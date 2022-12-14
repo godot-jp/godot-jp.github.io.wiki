@@ -1,0 +1,1 @@
+# Godot Japan User Community 更新マニュアル
